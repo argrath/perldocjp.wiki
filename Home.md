@@ -1,4 +1,4 @@
-Pod::L10Nに依存しています。
+Pod::L10N::Modelに依存しています。
 
 * [[podcalcratio]]
 * [[poddecode]]
